@@ -1,0 +1,31 @@
+body{
+    font-family: Arial, sans-serif;
+    background:#87CEEB;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    height:100vh;
+}
+
+.container{
+    background:white;
+    padding:25px;
+    border-radius:15px;
+    text-align:center;
+    width:350px;
+    box-shadow:0 0 15px rgba(0,0,0,0.2);
+}
+
+input{
+    width:70%;
+    padding:10px;
+}
+
+button{
+    padding:10px;
+    cursor:pointer;
+}
+
+#weather{
+    margin-top:20px;
+}
